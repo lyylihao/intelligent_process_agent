@@ -1,0 +1,57 @@
+[
+  {
+    "product": {
+      "id": "P-1001",
+      "name": "娉典綋",
+      "material": "HT250",
+      "type": "casting_part",
+      "weight": 12.5,
+      "size": "220x180x140"
+    },
+    "blank": {
+      "form": "閾镐欢",
+      "dimensions": "230x190x150"
+    },
+    "requirements": {
+      "tolerance": "IT7",
+      "roughness": "Ra1.6",
+      "heat_treatment": "鍘诲簲鍔涢€€鐏?,
+      "surface_treatment": "鍠锋紗"
+    },
+    "resources": {
+      "machines": ["VMC850", "鍗у紡闀楀簥"],
+      "tools": ["闈㈤摚鍒€", "绔嬮摚鍒€", "閽诲ご"],
+      "fixtures": ["涓撶敤澶瑰叿A"]
+    },
+    "constraints": {
+      "must_operations": ["娓呮礂"],
+      "forbidden_operations": [],
+      "preferred_machines": ["CNC绔嬪紡鍔犲伐涓績"]
+    }
+  },
+  {
+    "product": {
+      "id": "P-1002",
+      "name": "杞村",
+      "material": "40Cr",
+      "type": "shaft_sleeve",
+      "weight": 1.8
+    },
+    "blank": {
+      "form": "鍦嗛挗"
+    },
+    "requirements": {
+      "tolerance": "IT6",
+      "roughness": "Ra0.8"
+    },
+    "resources": {
+      "machines": ["鏁版帶杞﹀簥", "CNC绔嬪紡鍔犲伐涓績"],
+      "tools": ["澶栧渾杞﹀垁", "闀楀垁", "閾板垁"],
+      "fixtures": ["涓夌埅鍗＄洏"]
+    },
+    "constraints": {
+      "must_operations": ["鍊掕"],
+      "preferred_machines": ["鏁版帶杞﹀簥"]
+    }
+  }
+]

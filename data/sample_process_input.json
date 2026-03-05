@@ -1,0 +1,57 @@
+[
+  {
+    "product": {
+      "id": "P-1001",
+      "name": "泵体",
+      "material": "HT250",
+      "type": "casting_part",
+      "weight": 12.5,
+      "size": "220x180x140"
+    },
+    "blank": {
+      "form": "铸件",
+      "dimensions": "230x190x150"
+    },
+    "requirements": {
+      "tolerance": "IT7",
+      "roughness": "Ra1.6",
+      "heat_treatment": "去应力退火",
+      "surface_treatment": "喷漆"
+    },
+    "resources": {
+      "machines": ["VMC850", "卧式镗床"],
+      "tools": ["面铣刀", "立铣刀", "钻头"],
+      "fixtures": ["专用夹具A"]
+    },
+    "constraints": {
+      "must_operations": ["清洗"],
+      "forbidden_operations": [],
+      "preferred_machines": ["CNC立式加工中心"]
+    }
+  },
+  {
+    "product": {
+      "id": "P-1002",
+      "name": "轴套",
+      "material": "40Cr",
+      "type": "shaft_sleeve",
+      "weight": 1.8
+    },
+    "blank": {
+      "form": "圆钢"
+    },
+    "requirements": {
+      "tolerance": "IT6",
+      "roughness": "Ra0.8"
+    },
+    "resources": {
+      "machines": ["数控车床", "CNC立式加工中心"],
+      "tools": ["外圆车刀", "镗刀", "铰刀"],
+      "fixtures": ["三爪卡盘"]
+    },
+    "constraints": {
+      "must_operations": ["倒角"],
+      "preferred_machines": ["数控车床"]
+    }
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "product": {
+      "id": "P-2001",
+      "name": "闃€浣?,
+      "material": "QT500-7",
+      "type": "casting_part",
+      "weight": 8.7,
+      "size": "180x140x120"
+    },
+    "blank": {
+      "form": "閾镐欢",
+      "dimensions": "190x150x130"
+    },
+    "requirements": {
+      "tolerance": "IT7",
+      "roughness": "Ra1.6",
+      "heat_treatment": "鍘诲簲鍔涢€€鐏?,
+      "surface_treatment": "闃查攬鍠锋秱"
+    },
+    "resources": {
+      "machines": [
+        "CNC绔嬪紡鍔犲伐涓績",
+        "鍗у紡闀楀簥",
+        "涓夊潗鏍?
+      ],
+      "tools": [
+        "闈㈤摚鍒€",
+        "绔嬮摚鍒€",
+        "楹昏姳閽?,
+        "閾板垁"
+      ],
+      "fixtures": [
+        "娑插帇澶瑰叿",
+        "V鍨嬪潡"
+      ]
+    },
+    "constraints": {
+      "must_operations": [
+        "娓呮礂",
+        "姘斿瘑鎬ф祴璇?
+      ],
+      "forbidden_operations": [],
+      "preferred_machines": [
+        "CNC绔嬪紡鍔犲伐涓績"
+      ]
+    }
+  },
+  {
+    "product": {
+      "id": "P-2002",
+      "name": "浼犲姩杞村",
+      "material": "40Cr",
+      "type": "shaft_sleeve",
+      "weight": 1.2
+    },
+    "blank": {
+      "form": "鍦嗛挗"
+    },
+    "requirements": {
+      "tolerance": "IT6",
+      "roughness": "Ra0.8"
+    },
+    "resources": {
+      "machines": [
+        "鏁版帶杞﹀簥",
+        "CNC绔嬪紡鍔犲伐涓績"
+      ],
+      "tools": [
+        "澶栧渾杞﹀垁",
+        "鍐呭瓟闀楀垁",
+        "鍊掕鍒€"
+      ],
+      "fixtures": [
+        "涓夌埅鍗＄洏"
+      ]
+    },
+    "constraints": {
+      "must_operations": [
+        "鍊掕"
+      ],
+      "forbidden_operations": [
+        "琛ㄩ潰澶勭悊"
+      ],
+      "preferred_machines": [
+        "鏁版帶杞﹀簥"
+      ]
+    }
+  }
+]

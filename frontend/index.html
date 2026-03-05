@@ -1,0 +1,162 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI智能工艺平台（Demo）</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>AI智能工艺平台（Demo）</h1>
+      <div id="sessionLabel">会话: 初始化中...</div>
+    </header>
+
+    <main>
+      <section id="homeView" class="home-view">
+        <div class="entry-card">
+          <h2>工艺生成</h2>
+          <p>输入规格/PBOM，生成工艺路线并对话修订。</p>
+          <button id="goRouteBtn">进入工艺工作台</button>
+        </div>
+        <div class="entry-card">
+          <h2>BOM生成</h2>
+          <p>输入设计BOM，自动生成生产BOM并校验。</p>
+          <button id="goPbomBtn">进入BOM工作台</button>
+        </div>
+      </section>
+
+      <section id="pbomView" class="workspace hidden">
+        <div class="workspace-header">
+          <h2>BOM生成工作台</h2>
+          <button class="secondary tiny" id="pbomBackBtn">返回首页</button>
+        </div>
+        <div class="layout resizable" id="pbomLayout">
+          <section class="panel left">
+            <h3>输入区</h3>
+            <label>上传设计BOM JSON</label>
+            <input id="pbomFileInput" type="file" accept="application/json" />
+
+            <label>或粘贴 JSON</label>
+            <textarea id="pbomJsonInput" rows="13" placeholder="粘贴设计BOM JSON"></textarea>
+
+            <label>产品选择（数组时生效）</label>
+            <select id="pbomProductSelect"></select>
+
+            <div class="hint-box">
+              提示：BOM 生成默认仅按“层级结构 + 数量”处理；如提供生产BOM模板会优先复用模板结构。
+            </div>
+
+            <button id="pbomGenerateBtn">生成PBOM (v1)</button>
+          </section>
+          <div class="splitter" data-index="0" aria-label="调整列宽"></div>
+
+          <section class="panel center">
+            <h3>对话区</h3>
+            <div id="pbomChatLog" class="chat-log"></div>
+
+            <label>锁定节点 node_id（逗号分隔）</label>
+            <input id="pbomLockedNodes" type="text" placeholder="如: N001,N005" />
+
+            <div class="chat-input-row">
+              <input id="pbomChatInput" type="text" placeholder="例如：把辅料归到包装段" />
+              <button id="pbomSendBtn">发送</button>
+            </div>
+
+            <button class="secondary" id="pbomSuggestBtn">Copilot建议</button>
+            <ul id="pbomSuggestList" class="simple-list"></ul>
+          </section>
+          <div class="splitter" data-index="1" aria-label="调整列宽"></div>
+
+          <section class="panel right">
+            <h3>结果区</h3>
+            <div class="toolbar">
+              <label>版本</label>
+              <select id="pbomVersionSelect"></select>
+              <button id="pbomRefreshBtn">查看</button>
+              <button id="pbomExportBtn">导出</button>
+            </div>
+
+            <div id="pbomMeta" class="meta-box"></div>
+            <h4>节点树</h4>
+            <div id="pbomTreeWrap" class="tree-wrap"></div>
+
+            <h4>校验问题</h4>
+            <ul id="pbomValidationList" class="simple-list"></ul>
+
+            <h4>变更 Diff</h4>
+            <ul id="pbomDiffList" class="simple-list"></ul>
+          </section>
+        </div>
+      </section>
+
+      <section id="routeView" class="workspace hidden">
+        <div class="workspace-header">
+          <h2>工艺生成工作台</h2>
+          <button class="secondary tiny" id="routeBackBtn">返回首页</button>
+        </div>
+        <div class="layout resizable" id="routeLayout">
+          <section class="panel left">
+            <h3>输入区</h3>
+            <label>上传规格 JSON（可选）</label>
+            <input id="routeFileInput" type="file" accept="application/json" />
+
+            <label>或粘贴规格/PBOM JSON</label>
+            <textarea id="routeJsonInput" rows="13" placeholder="粘贴规格 JSON；留空可直接使用 PBOM latest"></textarea>
+
+            <label>产品选择（数组时生效）</label>
+            <select id="routeProductSelect"></select>
+
+            <label>缺失工艺卡策略</label>
+            <select id="routeMissingStrategy">
+              <option value="mark">标记待补充</option>
+              <option value="remove">删除路线点</option>
+            </select>
+
+            <div class="inline-buttons">
+              <button id="routeGenerateBtn">生成Route (v1)</button>
+              <button class="secondary" id="routeUsePbomBtn">一键使用 PBOM latest</button>
+            </div>
+          </section>
+          <div class="splitter" data-index="0" aria-label="调整列宽"></div>
+
+          <section class="panel center">
+            <h3>对话区</h3>
+            <div id="routeChatLog" class="chat-log"></div>
+
+            <label>锁定工序 op_id（逗号分隔）</label>
+            <input id="routeLockedOps" type="text" placeholder="如: OP020,OP040" />
+
+            <div class="chat-input-row">
+              <input id="routeChatInput" type="text" placeholder="例如：把热处理放到粗加工后、精加工前" />
+              <button id="routeSendBtn">发送</button>
+            </div>
+
+            <button class="secondary" id="routeSuggestBtn">Copilot建议</button>
+            <ul id="routeSuggestList" class="simple-list"></ul>
+          </section>
+          <div class="splitter" data-index="1" aria-label="调整列宽"></div>
+
+          <section class="panel right">
+            <h3>结果区</h3>
+            <div class="toolbar">
+              <label>版本</label>
+              <select id="routeVersionSelect"></select>
+              <button id="routeRefreshBtn">查看</button>
+              <button id="routeExportBtn">导出</button>
+            </div>
+
+            <div id="routeMeta" class="meta-box"></div>
+            <h4>工序列表</h4>
+            <div id="routeTableWrap" class="table-wrap"></div>
+
+            <h4>变更 Diff</h4>
+            <ul id="routeDiffList" class="simple-list"></ul>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+{
+  "product": {
+    "id": "P-3001",
+    "name": "减速箱总成",
+    "type": "gearbox"
+  },
+  "nodes": [
+    {
+      "node_id": "N001",
+      "parent_node_id": null,
+      "part_no": "ASSY-GBX-01",
+      "name": "减速箱总成",
+      "spec": "A型",
+      "qty": 1,
+      "uom": "set",
+      "attributes": { "material": null, "remarks": "顶层总成" }
+    },
+    {
+      "node_id": "N010",
+      "parent_node_id": "N001",
+      "part_no": "P-HOUS-01",
+      "name": "箱体毛坯",
+      "spec": "HT250",
+      "qty": 1,
+      "uom": "pcs",
+      "attributes": { "material": "HT250", "weight": 12.5 }
+    },
+    {
+      "node_id": "N020",
+      "parent_node_id": "N001",
+      "part_no": "P-SHAFT-01",
+      "name": "输入轴",
+      "spec": "40Cr",
+      "qty": 1,
+      "uom": "pcs",
+      "attributes": { "material": "40Cr" }
+    },
+    {
+      "node_id": "N030",
+      "parent_node_id": "N001",
+      "part_no": "STD-BRG-6205",
+      "name": "轴承6205",
+      "spec": null,
+      "qty": 2,
+      "uom": "pcs",
+      "attributes": { "remarks": "标准件" }
+    },
+    {
+      "node_id": "N040",
+      "parent_node_id": "N001",
+      "part_no": "PKG-BOX-01",
+      "name": "包装纸箱",
+      "spec": "B楞",
+      "qty": 1,
+      "uom": "pcs",
+      "attributes": { "remarks": "外包装" }
+    }
+  ],
+  "optional": {
+    "line": "LINE-A",
+    "site": "Suzhou"
+  }
+}

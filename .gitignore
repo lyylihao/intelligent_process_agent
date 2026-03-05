@@ -1,0 +1,5 @@
+﻿__pycache__/
+*.pyc
+.venv/
+route_agent.db
+.pytest_cache/

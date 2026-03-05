@@ -1,0 +1,1033 @@
+{
+  "product": {
+    "id": "BZ0074P1000",
+    "name": "天线体",
+    "type": "from_rd_bom"
+  },
+  "nodes": [
+    {
+      "node_id": "RDN0001",
+      "parent_node_id": null,
+      "part_no": "BZ0074P1000",
+      "name": "天线体",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0002",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P311000",
+      "name": "反射板(1380×305×19)",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0003",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P311002",
+      "name": "端面板（293）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0004",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P2004",
+      "name": "L型隔离a组件",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0005",
+      "parent_node_id": "RDN0004",
+      "part_no": "BZ0074P311005",
+      "name": "L型隔离a（1080）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0006",
+      "parent_node_id": "RDN0004",
+      "part_no": "BZ0074P322003",
+      "name": "隔离垫片a1（334）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0007",
+      "parent_node_id": "RDN0004",
+      "part_no": "BZ0074P322005",
+      "name": "隔离垫片ab（388）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0008",
+      "parent_node_id": "RDN0004",
+      "part_no": "BZ0074P322004",
+      "name": "隔离垫片a2（278）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0009",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P2005",
+      "name": "L型隔离b组件",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0010",
+      "parent_node_id": "RDN0009",
+      "part_no": "BZ0074P311006",
+      "name": "L型隔离b（1080）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0011",
+      "parent_node_id": "RDN0009",
+      "part_no": "BZ0074P322006",
+      "name": "隔离垫片b1（404）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0012",
+      "parent_node_id": "RDN0009",
+      "part_no": "BZ0074P322005",
+      "name": "隔离垫片ab（388）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0013",
+      "parent_node_id": "RDN0009",
+      "part_no": "BZ0074P322007",
+      "name": "隔离垫片b2（208）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0014",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P2006",
+      "name": "L型隔离c组件",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0015",
+      "parent_node_id": "RDN0014",
+      "part_no": "BZ0074P322002",
+      "name": "L型隔离垫片c（1080）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0016",
+      "parent_node_id": "RDN0014",
+      "part_no": "BZ0074P311007",
+      "name": "L型隔离c（1080）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0017",
+      "parent_node_id": "RDN0001",
+      "part_no": "ZTTX-P-TY-00138",
+      "name": "1727压铸振子6组件",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0018",
+      "parent_node_id": "RDN0017",
+      "part_no": "ZTTX-P-TY-20007",
+      "name": "1727压铸振子4-馈电组件1",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0019",
+      "parent_node_id": "RDN0017",
+      "part_no": "ZTTX-P-TY-20008",
+      "name": "1727压铸振子4-馈电组件2",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0020",
+      "parent_node_id": "RDN0017",
+      "part_no": "ZTTX-P-TY-20041",
+      "name": "1727压铸振子6",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0021",
+      "parent_node_id": "RDN0017",
+      "part_no": "ZTTX-P-TY-30239",
+      "name": "1727压铸振子6-振子垫",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0022",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P2002",
+      "name": "JX介质移相器组件1-9",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0023",
+      "parent_node_id": "RDN0022",
+      "part_no": "BZ0052P2017",
+      "name": "JX介质移相器1-9",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0024",
+      "parent_node_id": "RDN0022",
+      "part_no": "BZ0070P355013",
+      "name": "5213连接件",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0025",
+      "parent_node_id": "RDN0022",
+      "part_no": "BZ0074P2001",
+      "name": "移相器固定座组件",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0026",
+      "parent_node_id": "RDN0025",
+      "part_no": "BZ0070P355015",
+      "name": "5558固定座",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0027",
+      "parent_node_id": "RDN0025",
+      "part_no": "BZ0070P355016",
+      "name": "5547固定座",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0028",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P2000",
+      "name": "导向杆组件",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0029",
+      "parent_node_id": "RDN0028",
+      "part_no": "BZ0000P321027",
+      "name": "导向杆支撑（H22.2）",
+      "spec": null,
+      "qty": 2.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0030",
+      "parent_node_id": "RDN0028",
+      "part_no": "BZ0000P321026",
+      "name": "导向杆滑套",
+      "spec": null,
+      "qty": 2.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0031",
+      "parent_node_id": "RDN0028",
+      "part_no": "ZTTX-P-TY-80013",
+      "name": "导向杆φ3x153",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0032",
+      "parent_node_id": "RDN0001",
+      "part_no": "ZTTX-P-TY-30308",
+      "name": "前螺杆支撑(H16.2)",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0033",
+      "parent_node_id": "RDN0001",
+      "part_no": "ZTTX-P-TY-30307",
+      "name": "后螺杆支撑(H16.2)",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0034",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0034P322010",
+      "name": "电机垫片（89×57×0.4）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0035",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0446035",
+      "name": "内置RCU 一体式1T1",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0036",
+      "parent_node_id": "RDN0001",
+      "part_no": "ZTTX-P-TY-30061",
+      "name": "螺杆(Tr10x2x123)",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0037",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P311009",
+      "name": "几字型传动板",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0038",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A1023283",
+      "name": "滑块(Tr10x2)",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0039",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P311011",
+      "name": "转接件a",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0040",
+      "parent_node_id": "RDN0001",
+      "part_no": "ZTTX-P-TY-30370",
+      "name": "拉杆支撑2.5(H21)",
+      "spec": null,
+      "qty": 2.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0041",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P323001",
+      "name": "传动拉杆a",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0042",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P323002",
+      "name": "传动拉杆b",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0043",
+      "parent_node_id": "RDN0001",
+      "part_no": "ZTTX-P-TY-30056",
+      "name": "双层拉杆支撑",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0044",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P311012",
+      "name": "移相器转接a",
+      "spec": null,
+      "qty": 2.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0045",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P311013",
+      "name": "移相器转接b",
+      "spec": null,
+      "qty": 2.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0046",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0008P321005",
+      "name": "5230标尺显示套",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0047",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P311015",
+      "name": "转接件b",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0048",
+      "parent_node_id": "RDN0001",
+      "part_no": "ZTTX-P-TY-30251",
+      "name": "标尺模件（280）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0049",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0063P313001",
+      "name": "5225支承座",
+      "spec": null,
+      "qty": 4.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0050",
+      "parent_node_id": "RDN0001",
+      "part_no": "A1055411",
+      "name": "圆D型三孔连接器单头线缆组件(180mm 蓝色)",
+      "spec": null,
+      "qty": 4.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0051",
+      "parent_node_id": "RDN0001",
+      "part_no": "A1055410",
+      "name": "圆D型三孔连接器单头线缆组件(180mm 红色)",
+      "spec": null,
+      "qty": 5.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0052",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P351001",
+      "name": "UPVC天线罩(315×130×1383)",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0053",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P354000",
+      "name": "下端盖(315×130)",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0054",
+      "parent_node_id": "RDN0001",
+      "part_no": "ZTTX-P-TY-30521",
+      "name": "上端盖(315×130)",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0055",
+      "parent_node_id": "RDN0001",
+      "part_no": "ZTTX-P-TY-30386",
+      "name": "防撞支撑(H45 2.5)",
+      "spec": null,
+      "qty": 4.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0056",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A1038757",
+      "name": "5160支撑桥",
+      "spec": null,
+      "qty": 4.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0057",
+      "parent_node_id": "RDN0001",
+      "part_no": "ZTTX-P-TY-30250",
+      "name": "双头线卡",
+      "spec": null,
+      "qty": 40.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0058",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P340000",
+      "name": "2G校准网络板",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0059",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0052P324000",
+      "name": "校准板垫板",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0060",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0174218",
+      "name": "插销式扎带4.8×130",
+      "spec": null,
+      "qty": 10.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0061",
+      "parent_node_id": "RDN0001",
+      "part_no": "ZTTX-P-TY-10099",
+      "name": "M型连接板(200)",
+      "spec": null,
+      "qty": 2.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0062",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0174213",
+      "name": "不锈钢内六角花形盘头耐落螺钉M4×8",
+      "spec": null,
+      "qty": 33.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0063",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0174211",
+      "name": "不锈钢内六角花形盘头耐落螺钉M4×10",
+      "spec": null,
+      "qty": 44.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0064",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0425571",
+      "name": "止退铆钉 ST4060",
+      "spec": null,
+      "qty": 41.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0065",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0425569",
+      "name": "止退铆钉 ST3055",
+      "spec": null,
+      "qty": 8.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0066",
+      "parent_node_id": "RDN0065",
+      "part_no": "88.118.1/A0570063",
+      "name": "不锈钢平垫圈 6",
+      "spec": null,
+      "qty": 8.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0067",
+      "parent_node_id": "RDN0065",
+      "part_no": "88.118.1/A0570062",
+      "name": "不锈钢弹簧垫圈 6",
+      "spec": null,
+      "qty": 8.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0068",
+      "parent_node_id": "RDN0065",
+      "part_no": "88.118.1/A0569950",
+      "name": "不锈钢六角头耐落绝缘螺栓M6×20",
+      "spec": null,
+      "qty": 8.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0069",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0569954",
+      "name": "不锈钢内六角花形盘头耐落螺钉M5×10",
+      "spec": null,
+      "qty": 12.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0070",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0425935",
+      "name": "不锈钢内六角花形盘头耐落组合螺钉M3×10",
+      "spec": null,
+      "qty": 22.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0071",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0666711",
+      "name": "贴片电阻 C2512|100Ω|1%|2W",
+      "spec": null,
+      "qty": 3.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0072",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0666713",
+      "name": "贴片电阻 C1206|100Ω|1%|0.25W",
+      "spec": null,
+      "qty": 4.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0073",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0666714",
+      "name": "贴片电阻 C1210|49.9Ω|1%|0.5w",
+      "spec": null,
+      "qty": 8.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0074",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0612794",
+      "name": "不锈钢十字槽盘头开槽割尾自攻螺钉 M3×10",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0075",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0484153",
+      "name": "一体式功分器组件1T2",
+      "spec": null,
+      "qty": 8.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0076",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0185068",
+      "name": "一体式功分器组件（1T1）",
+      "spec": null,
+      "qty": 8.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0077",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0008P321017",
+      "name": "5138电缆夹",
+      "spec": null,
+      "qty": 8.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0078",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P361000",
+      "name": "0201型包装箱（1680×373×193）",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0079",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P372000",
+      "name": "下泡沫(315×130)",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0080",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P372001",
+      "name": "垫块(315)",
+      "spec": null,
+      "qty": 4.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0081",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P372002",
+      "name": "上泡沫(315×130)",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0082",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P372003",
+      "name": "支架垫块(315)",
+      "spec": null,
+      "qty": 2.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0083",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0034P362000",
+      "name": "侧纸板(100×190)",
+      "spec": null,
+      "qty": 4.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0084",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0180974",
+      "name": "射频同轴电缆SFF 141-50-13 蓝色",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0085",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0046558",
+      "name": "射频同轴电缆SFF 141-50-13 红色",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0086",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0174210",
+      "name": "天线专用件 天线安装支架|00-ZJ23（16）|/",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0087",
+      "parent_node_id": "RDN0001",
+      "part_no": "BZ0074P2007",
+      "name": "辅料",
+      "spec": null,
+      "qty": 1.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0088",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0197442",
+      "name": "保护膜",
+      "spec": null,
+      "qty": 0.048,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0089",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0237576",
+      "name": "锡膏",
+      "spec": null,
+      "qty": 7.0,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0090",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0255068",
+      "name": "锡丝",
+      "spec": null,
+      "qty": 6.92,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0091",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0379492",
+      "name": "硅酮胶瓷白色",
+      "spec": null,
+      "qty": 0.042,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0092",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0418080",
+      "name": "擦机布",
+      "spec": null,
+      "qty": 0.002,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0093",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0616229",
+      "name": "树脂碳带",
+      "spec": null,
+      "qty": 0.005,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0094",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0640099",
+      "name": "胶带 BOPP（常规透明胶带）",
+      "spec": null,
+      "qty": 0.01,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0095",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0640381",
+      "name": "纸胶带",
+      "spec": null,
+      "qty": 0.05,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0096",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/40238246",
+      "name": "纸护角50mm-5.0mm-1650mm",
+      "spec": null,
+      "qty": 0.1904,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0097",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/40036478",
+      "name": "纸护角50mm-5.0mm-1300mm",
+      "spec": null,
+      "qty": 0.0952,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0098",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0612861",
+      "name": "纸护角50mm-5.0mm-1500mm",
+      "spec": null,
+      "qty": 0.0952,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0099",
+      "parent_node_id": "RDN0001",
+      "part_no": "ZTTX-P-TY-90115",
+      "name": "木栈板(1800×1200×140)",
+      "spec": null,
+      "qty": 0.0476,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0100",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0108315",
+      "name": "塑钢带",
+      "spec": null,
+      "qty": 0.002,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0101",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0168583",
+      "name": "塑钢带",
+      "spec": null,
+      "qty": 0.1,
+      "uom": "pcs",
+      "attributes": {}
+    },
+    {
+      "node_id": "RDN0102",
+      "parent_node_id": "RDN0001",
+      "part_no": "88.118.1/A0299671",
+      "name": "U型护线齿KG-024",
+      "spec": null,
+      "qty": 0.35,
+      "uom": "pcs",
+      "attributes": {}
+    }
+  ],
+  "optional": {
+    "source": "研发BOM",
+    "note": "仅保留层级结构与数量"
+  }
+}
